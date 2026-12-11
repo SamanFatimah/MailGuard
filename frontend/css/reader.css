@@ -1,0 +1,55 @@
+/* Reading pane: AI analysis + full message */
+
+.reader { overflow-y: auto; min-width: 0; }
+.reader-empty { height: 100%; display: grid; place-items: center; text-align: center; color: var(--faint); }
+.reader-empty .big { width: 64px; height: 64px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); display: grid; place-items: center; margin: 0 auto 14px; color: var(--accent); }
+.reader-empty .big svg.i { width: 28px; height: 28px; }
+.reader-inner { max-width: 860px; margin: 0 auto; padding: 28px 36px 48px; }
+.back { display: none; align-items: center; gap: 6px; color: var(--muted); margin-bottom: 14px; font-weight: 500; }
+h1.mail-subject { font-size: 22px; line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 18px; font-weight: 700; }
+.sender-line { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.sender-line .avatar { width: 42px; height: 42px; }
+.sender-name { font-weight: 600; }
+.sender-addr { color: var(--muted); font-size: 13px; }
+.sender-line .date { margin-left: auto; font-size: 13px; }
+
+.analysis { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 20px; }
+.verdict { display: flex; align-items: center; gap: 14px; padding: 16px 20px; }
+.analysis.spam .verdict { background: var(--spam-soft); }
+.analysis.safe .verdict { background: var(--safe-soft); }
+.verdict-icon { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: #fff; flex: none; }
+.analysis.spam .verdict-icon { background: var(--spam); }
+.analysis.safe .verdict-icon { background: var(--safe); }
+.verdict-title { font-weight: 700; font-size: 16px; }
+.analysis.spam .verdict-title { color: var(--spam); }
+.analysis.safe .verdict-title { color: var(--safe); }
+.verdict-sub { color: #4b5160; font-size: 13px; margin-top: 2px; }
+.toggle { margin-left: auto; color: var(--muted); font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 4px; }
+.toggle svg.i { transition: transform .2s; }
+.analysis.collapsed .toggle svg.i { transform: rotate(-90deg); }
+.analysis.collapsed .analysis-body { display: none; }
+.analysis-body { padding: 18px 20px 20px; display: grid; gap: 18px; }
+.scores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.score { border: 1px solid var(--line-soft); border-radius: 10px; padding: 12px 14px; }
+.score-label { font-size: 12px; color: var(--muted); }
+.score-value { font-size: 18px; font-weight: 700; margin: 4px 0 8px; }
+.bar { height: 6px; border-radius: 99px; background: var(--line-soft); overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 99px; transition: width .6s ease; }
+.score-note { font-size: 12px; margin-top: 8px; font-weight: 500; }
+.block-title { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); margin-bottom: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; background: #fafbfc; }
+.chip b { font-size: 10.5px; letter-spacing: .04em; color: var(--accent); background: var(--accent-soft); padding: 2px 6px; border-radius: 5px; }
+.chip code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+.chip .arrow { color: var(--faint); }
+.word { background: var(--spam-soft); border-color: #f6d5d8; color: var(--spam); font-weight: 500; }
+.none { color: var(--faint); font-size: 13px; }
+
+.message { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+.message iframe { width: 100%; height: 40px; border: 0; display: block; }
+.loading-line { height: 14px; margin: 10px 0; }
+.reader-empty-title { font-weight: 600; color: #4b5160; }
+.reader-empty-sub { margin-top: 4px; }
+.score-note.agree { color: var(--safe); }
+.score-note.differ { color: var(--warn); }
+.verdict { cursor: pointer; }

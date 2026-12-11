@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MailGuard</title>
+  <link rel="icon" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/email-list.css">
+  <link rel="stylesheet" href="css/reader.css">
+  <link rel="stylesheet" href="css/report.css">
+  <link rel="stylesheet" href="css/toast.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- Left menu -->
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark" data-icon="shield"></div><span>MailGuard</span></div>
+
+    <div class="nav-label">Mailbox</div>
+    <button class="nav-item active" data-view="inbox"><i data-icon="inbox"></i><span class="label">Inbox</span><span class="count" data-count="inbox"></span></button>
+    <button class="nav-item" data-view="gspam"><i data-icon="alert"></i><span class="label">Gmail spam</span><span class="count" data-count="gspam"></span></button>
+
+    <div class="nav-label">AI verdict</div>
+    <button class="nav-item" data-view="aispam"><i data-icon="shieldX"></i><span class="label">Spam</span><span class="count" data-count="aispam"></span></button>
+    <button class="nav-item" data-view="aisafe"><i data-icon="shieldCheck"></i><span class="label">Safe</span><span class="count" data-count="aisafe"></span></button>
+    <button class="nav-item" data-view="differ"><i data-icon="compare"></i><span class="label">Differs from Gmail</span><span class="count" data-count="differ"></span></button>
+
+    <div class="nav-label">Model</div>
+    <button class="nav-item" data-view="report"><i data-icon="chart"></i><span class="label">Performance</span></button>
+
+    <div class="account"><div class="status" id="status"></div><span id="account">Connecting…</span></div>
+  </aside>
+
+  <!-- Email list -->
+  <section class="list">
+    <div class="list-head">
+      <h2 class="list-title"><span id="viewTitle">Inbox</span><small id="viewCount"></small></h2>
+      <label class="search"><i data-icon="search"></i><input id="search" placeholder="Search mail" autocomplete="off"></label>
+    </div>
+    <div class="banner" id="banner"></div>
+    <div class="rows" id="rows">
+      <div id="skeleton"></div>
+      <div class="empty" id="empty" hidden>No emails here</div>
+    </div>
+    <div class="list-foot" id="foot" hidden><button class="btn-ghost" id="loadMore">Load older emails</button></div>
+  </section>
+
+  <!-- Reading pane -->
+  <main class="reader" id="reader">
+    <div class="reader-empty">
+      <div>
+        <div class="big" data-icon="mail"></div>
+        <div class="reader-empty-title">Select an email to read it</div>
+        <div class="reader-empty-sub">The AI analysis appears above the message</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Model performance -->
+  <section class="report" id="report"></section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

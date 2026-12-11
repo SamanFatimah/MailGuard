@@ -1,0 +1,38 @@
+{
+  "dataset": "emails.csv",
+  "total_emails": 5695,
+  "spam_emails": 1368,
+  "test_size": 1139,
+  "Naive Bayes": {
+    "accuracy": 0.9824,
+    "precision": 0.9739,
+    "recall": 0.9526,
+    "f1": 0.9631,
+    "confusion_matrix": [
+      [
+        858,
+        7
+      ],
+      [
+        13,
+        261
+      ]
+    ]
+  },
+  "Logistic Regression": {
+    "accuracy": 0.9851,
+    "precision": 0.9886,
+    "recall": 0.9489,
+    "f1": 0.9683,
+    "confusion_matrix": [
+      [
+        862,
+        3
+      ],
+      [
+        14,
+        260
+      ]
+    ]
+  }
+}

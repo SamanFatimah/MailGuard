@@ -1,0 +1,6 @@
+/* Page layout: sidebar | email list | reading pane */
+
+.app { display: grid; grid-template-columns: 232px 420px minmax(0, 1fr); height: 100vh; }
+.app.report-mode { grid-template-columns: 232px minmax(0, 1fr); }
+.app.report-mode .list, .app.report-mode .reader { display: none; }
+.app:not(.report-mode) .report { display: none; }

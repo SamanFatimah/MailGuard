@@ -1,0 +1,26 @@
+/* Colours, fonts and shared styles */
+
+:root {
+  --bg: #f4f5f8;
+  --panel: #ffffff;
+  --line: #e6e8ee;
+  --line-soft: #eff1f5;
+  --text: #151821;
+  --muted: #6b7280;
+  --faint: #9aa1ad;
+  --accent: #4f46e5;
+  --accent-soft: #eef0ff;
+  --spam: #d92d3a;
+  --spam-soft: #fdeeef;
+  --safe: #0f8a5f;
+  --safe-soft: #e8f6ef;
+  --warn: #b7791f;
+  --warn-soft: #fdf5e6;
+  --radius: 12px;
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { font-family: var(--font); color: var(--text); background: var(--bg); font-size: 14px; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+svg.i { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }

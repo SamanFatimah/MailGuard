@@ -1,0 +1,30 @@
+/* Model performance page */
+
+.report { overflow-y: auto; background: var(--bg); border-left: 1px solid var(--line); }
+.report-inner { max-width: 1040px; margin: 0 auto; padding: 32px 36px 48px; }
+.report h2 { font-size: 24px; letter-spacing: -0.02em; margin: 0 0 4px; }
+.report .sub { color: var(--muted); margin: 0 0 24px; }
+.pipeline { display: flex; align-items: stretch; gap: 8px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin-bottom: 20px; overflow-x: auto; }
+.step { flex: 1; min-width: 120px; border-radius: 10px; background: var(--bg); padding: 12px; }
+.step .k { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+.step .t { font-weight: 600; margin-top: 4px; }
+.step .d { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.pipe-arrow { display: grid; place-items: center; color: var(--faint); }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.card-head h3 { margin: 0; font-size: 17px; }
+.pill { font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.metric { display: grid; grid-template-columns: 90px 1fr 56px; align-items: center; gap: 12px; margin-bottom: 12px; }
+.metric .name { color: var(--muted); }
+.metric .val { text-align: right; font-weight: 700; }
+.metric .bar { height: 8px; }
+.cm-title { margin: 22px 0 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); }
+.cm { display: grid; grid-template-columns: 92px 1fr 1fr; gap: 6px; font-size: 12.5px; }
+.cm .h { color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; }
+.cm .h.left { justify-content: flex-start; }
+.cm .cell { border-radius: 10px; padding: 14px 8px; text-align: center; }
+.cm .cell b { display: block; font-size: 20px; }
+.cm .cell span { color: var(--muted); font-size: 11.5px; }
+.cm .good { background: var(--safe-soft); } .cm .good b { color: var(--safe); }
+.cm .bad { background: var(--spam-soft); } .cm .bad b { color: var(--spam); }
